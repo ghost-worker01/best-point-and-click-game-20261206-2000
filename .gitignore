@@ -1,0 +1,9 @@
+competition.json
+requirements.json
+download-kit.mjs
+kit-new.tar.gz
+kit-new/
+out/
+bundle.tar.gz
+*.log
+shots.json
